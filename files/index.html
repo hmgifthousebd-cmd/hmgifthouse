@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HM Gift House — কাস্টম মগ প্রিন্টিং বাংলাদেশ</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E8212A;--dark-red:#B91C24;--gold:#F5A623;--dark:#1A1A2E;--darker:#0D0D1A;--white:#FFFFFF;--light-gray:#F8F8F8;--text-gray:#555;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Hind Siliguri',sans-serif;background:var(--white);color:var(--dark);overflow-x:hidden;}
+.topbar{background:var(--dark);color:var(--gold);text-align:center;padding:10px;font-size:14px;font-weight:600;animation:pulse-bg 3s infinite;}
+@keyframes pulse-bg{0%,100%{background:var(--dark)}50%{background:#2a0a0c}}
+.hero{background:linear-gradient(135deg,#1A1A2E 0%,#2d0a0e 50%,#1A1A2E 100%);color:white;padding:60px 20px 50px;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(232,33,42,.25) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(245,166,35,.12) 0%,transparent 60%);pointer-events:none;}
+.hero-badge{display:inline-block;background:rgba(245,166,35,.15);border:1px solid var(--gold);color:var(--gold);padding:6px 18px;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:20px;}
+.hero h1{font-size:clamp(26px,5vw,48px);font-weight:700;line-height:1.25;margin-bottom:18px;}
+.hero h1 span.highlight{color:var(--gold);}
+.hero h1 span.red{color:var(--red);}
+.hero-sub{font-size:clamp(14px,2.5vw,18px);color:rgba(255,255,255,.75);max-width:600px;margin:0 auto 30px;line-height:1.7;}
+.hero-cta-group{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.btn-primary{background:linear-gradient(135deg,var(--red),var(--dark-red));color:white;padding:15px 32px;border-radius:50px;font-size:16px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 30px rgba(232,33,42,.45);transition:transform .2s;animation:pulse-btn 2s infinite;}
+@keyframes pulse-btn{0%,100%{box-shadow:0 8px 30px rgba(232,33,42,.45)}50%{box-shadow:0 8px 50px rgba(232,33,42,.7)}}
+.btn-primary:hover{transform:translateY(-3px);}
+.btn-secondary{background:transparent;color:white;padding:15px 26px;border-radius:50px;font-size:15px;font-weight:600;text-decoration:none;border:2px solid rgba(255,255,255,.3);transition:all .2s;}
+.btn-secondary:hover{border-color:white;background:rgba(255,255,255,.08);}
+
+/* SLIDER */
+.slider-section{background:var(--dark);}
+.slider-wrap{position:relative;overflow:hidden;width:100%;}
+.slider-track{display:flex;transition:transform .5s ease;}
+.slide{min-width:100%;position:relative;}
+.slide img{width:100%;height:380px;object-fit:cover;display:block;}
+.slide-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.78));color:white;padding:28px 24px 20px;text-align:center;}
+.slide-caption h3{font-size:clamp(17px,3vw,26px);font-weight:700;margin-bottom:4px;}
+.slide-caption p{font-size:clamp(13px,2vw,16px);opacity:.85;margin-bottom:6px;}
+.slide-caption .price{color:var(--gold);font-size:clamp(20px,3vw,30px);font-weight:700;}
+.slider-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.35);color:white;width:42px;height:42px;border-radius:50%;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;z-index:10;}
+.slider-btn:hover{background:var(--red);border-color:var(--red);}
+.slider-prev{left:12px;}
+.slider-next{right:12px;}
+.slider-dots{display:flex;justify-content:center;gap:8px;padding:12px;background:var(--dark);}
+.dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:all .2s;}
+.dot.active{background:var(--gold);transform:scale(1.3);}
+
+.trust-strip{background:var(--light-gray);padding:18px;display:flex;justify-content:center;gap:26px;flex-wrap:wrap;border-bottom:2px solid #eee;}
+.trust-item{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;}
+.trust-item .icon{font-size:18px;}
+section{padding:65px 20px;}
+.section-label{display:inline-block;background:#fff0f0;color:var(--red);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:12px;}
+.section-title{font-size:clamp(22px,4vw,36px);font-weight:700;line-height:1.3;margin-bottom:12px;}
+.section-sub{font-size:15px;color:var(--text-gray);max-width:560px;line-height:1.7;}
+.centered{text-align:center;margin:0 auto;}
+
+.partner-section{background:#fffbf0;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:26px 20px;text-align:center;}
+.partner-inner{max-width:700px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;}
+.partner-badge{background:var(--gold);color:var(--dark);font-size:11px;font-weight:700;padding:4px 14px;border-radius:50px;white-space:nowrap;}
+.partner-text{font-size:15px;font-weight:600;color:var(--dark);line-height:1.5;}
+.partner-text span{color:var(--red);font-weight:700;}
+
+.pain-section{background:var(--dark);color:white;text-align:center;}
+.pain-section .section-label{background:rgba(232,33,42,.2);}
+.pain-section .section-title{color:white;}
+.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:860px;margin:0 auto 34px;}
+.pain-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:24px 18px;text-align:left;}
+.pain-card .emoji{font-size:26px;margin-bottom:10px;display:block;}
+.pain-card p{font-size:14px;color:rgba(255,255,255,.75);line-height:1.6;}
+.pain-solution{background:linear-gradient(135deg,var(--red),var(--dark-red));border-radius:20px;padding:26px;max-width:560px;margin:0 auto;font-size:17px;font-weight:600;line-height:1.6;}
+
+.products-section{background:var(--white);text-align:center;}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:980px;margin:42px auto 0;}
+.product-card{border:2px solid #f0f0f0;border-radius:20px;padding:22px 18px;position:relative;transition:all .25s;background:white;}
+.product-card:hover{border-color:var(--red);transform:translateY(-6px);box-shadow:0 20px 50px rgba(232,33,42,.12);}
+.product-card.popular{border-color:var(--gold);box-shadow:0 8px 30px rgba(245,166,35,.2);}
+.popular-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--dark);font-size:11px;font-weight:700;padding:4px 16px;border-radius:50px;white-space:nowrap;}
+.product-img{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:14px;background:#f9f9f9;}
+.product-name{font-size:17px;font-weight:700;margin-bottom:6px;}
+.product-desc{font-size:13px;color:var(--text-gray);margin-bottom:14px;line-height:1.5;}
+.product-price{font-size:26px;font-weight:700;color:var(--red);}
+.product-price span{font-size:13px;color:var(--text-gray);font-weight:400;}
+
+.how-section{background:#fafafa;text-align:center;}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));max-width:960px;margin:42px auto 0;position:relative;}
+.step{padding:20px 14px;position:relative;}
+.step-num{width:50px;height:50px;background:linear-gradient(135deg,var(--red),var(--dark-red));color:white;border-radius:50%;font-size:19px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;box-shadow:0 6px 20px rgba(232,33,42,.35);}
+.step-title{font-size:15px;font-weight:700;margin-bottom:6px;}
+.step-desc{font-size:13px;color:var(--text-gray);line-height:1.6;}
+.step-tag{display:inline-block;background:#fff0f0;color:var(--red);font-size:11px;font-weight:700;padding:3px 10px;border-radius:50px;margin-top:8px;}
+.step-arrow{position:absolute;right:-10px;top:34px;font-size:20px;color:var(--red);z-index:2;}
+
+.courier-section{background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:white;text-align:center;}
+.courier-section .section-title{color:white;}
+.courier-section .section-sub{color:rgba(255,255,255,.75);margin:0 auto 40px;}
+.courier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;max-width:900px;margin:0 auto 26px;}
+.courier-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:28px 16px;transition:all .25s;position:relative;overflow:hidden;}
+.courier-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),var(--gold));}
+.courier-card:hover{background:rgba(255,255,255,.12);transform:translateY(-5px);}
+.courier-card.free-card{border-color:var(--gold);background:rgba(245,166,35,.1);}
+.courier-card.free-card::before{background:linear-gradient(90deg,var(--gold),#fff176);}
+.courier-qty{font-size:24px;font-weight:700;color:var(--gold);margin-bottom:5px;}
+.courier-label{font-size:13px;color:rgba(255,255,255,.7);margin-bottom:14px;}
+.courier-price{font-size:32px;font-weight:700;color:white;}
+.courier-price.free{color:var(--gold);font-size:22px;}
+.courier-price-sub{font-size:11px;color:rgba(255,255,255,.5);margin-top:4px;}
+.courier-icon{font-size:34px;margin-bottom:12px;display:block;}
+.courier-note{background:rgba(245,166,35,.15);border:1px solid rgba(245,166,35,.3);border-radius:14px;padding:16px 20px;max-width:600px;margin:0 auto;font-size:14px;color:rgba(255,255,255,.9);line-height:1.7;}
+
+.why-section{background:linear-gradient(135deg,var(--dark) 0%,#2d0a0e 100%);color:white;text-align:center;}
+.why-section .section-title{color:white;}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;max-width:860px;margin:42px auto 0;}
+.why-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px 18px;transition:all .25s;}
+.why-card:hover{background:rgba(232,33,42,.15);border-color:var(--red);transform:translateY(-4px);}
+.why-icon{font-size:32px;margin-bottom:12px;display:block;}
+.why-title{font-size:15px;font-weight:700;margin-bottom:6px;}
+.why-desc{font-size:13px;color:rgba(255,255,255,.65);line-height:1.6;}
+
+.urgency-section{background:linear-gradient(135deg,var(--red),#c00);color:white;text-align:center;padding:54px 20px;}
+.urgency-section h2{font-size:clamp(22px,4vw,36px);font-weight:700;margin-bottom:12px;}
+.urgency-section p{font-size:16px;opacity:.9;margin-bottom:28px;line-height:1.6;}
+.urgency-section .btn-primary{background:white;color:var(--red);animation:none;display:inline-flex;margin:0 auto;}
+
+.order-section{background:var(--light-gray);text-align:center;}
+.order-box{max-width:460px;margin:34px auto 0;background:white;border-radius:22px;padding:34px 26px;box-shadow:0 20px 60px rgba(0,0,0,.08);border:2px solid #f0f0f0;}
+.order-methods{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px;}
+.order-method{border:2px solid #f0f0f0;border-radius:14px;padding:18px 12px;text-decoration:none;color:var(--dark);transition:all .2s;display:block;}
+.order-method:hover{border-color:var(--red);background:#fff8f8;transform:translateY(-3px);}
+.order-method .method-icon{font-size:28px;display:block;margin-bottom:6px;}
+.order-method .method-name{font-size:14px;font-weight:700;}
+.order-method .method-sub{font-size:11px;color:var(--text-gray);margin-top:2px;}
+.order-info{background:#f0fdf4;border:1px solid #86efac;border-radius:12px;padding:14px;font-size:13px;color:#166534;line-height:1.8;text-align:left;}
+
+.faq-section{background:white;}
+.faq-wrap{max-width:680px;margin:42px auto 0;}
+.faq-item{border:1px solid #eee;border-radius:14px;margin-bottom:10px;overflow:hidden;transition:box-shadow .2s;}
+.faq-item:hover{box-shadow:0 4px 20px rgba(0,0,0,.06);}
+.faq-q{padding:15px 20px;font-weight:700;font-size:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:white;border:none;width:100%;text-align:left;font-family:'Hind Siliguri',sans-serif;color:var(--dark);}
+.faq-q .arrow{font-size:20px;transition:transform .25s;color:var(--red);flex-shrink:0;}
+.faq-q.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .25s;font-size:13px;color:var(--text-gray);line-height:1.7;padding:0 20px;}
+.faq-a.open{max-height:250px;padding:0 20px 15px;}
+
+footer{background:var(--darker);color:rgba(255,255,255,.7);text-align:center;padding:44px 20px 26px;}
+.footer-logo{font-size:24px;font-weight:700;color:white;margin-bottom:8px;}
+.footer-logo span{color:var(--gold);}
+.footer-tagline{font-size:13px;margin-bottom:20px;}
+.footer-contact{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:20px;}
+.footer-contact a{color:rgba(255,255,255,.75);text-decoration:none;font-size:13px;display:flex;align-items:center;gap:5px;transition:color .2s;}
+.footer-contact a:hover{color:var(--gold);}
+.footer-bottom{font-size:11px;border-top:1px solid rgba(255,255,255,.1);padding-top:16px;margin-top:8px;}
+
+.sticky-cta{position:fixed;bottom:20px;right:20px;z-index:999;}
+.sticky-btn{display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:50px;font-size:14px;font-weight:700;text-decoration:none;color:white;box-shadow:0 4px 20px rgba(0,0,0,.3);background:#25D366;font-family:'Hind Siliguri',sans-serif;transition:transform .2s;}
+.sticky-btn:hover{transform:scale(1.05);}
+
+.fade-up{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease;}
+.fade-up.visible{opacity:1;transform:translateY(0);}
+@media(max-width:600px){.order-methods{grid-template-columns:1fr;}.step-arrow{display:none;}.steps{gap:12px;}.trust-strip{gap:12px;}.partner-inner{flex-direction:column;gap:8px;}.slide img{height:220px;}}
+</style>
+</head>
+<body>
+
+<div class="topbar">🎉 এখন অর্ডার করুন — সারা বাংলাদেশে হোম ডেলিভারি! &nbsp;|&nbsp; 📞 01581-657237</div>
+
+<section class="hero">
+  <div class="hero-badge">🇧🇩 বাংলাদেশের বিশ্বস্ত কাস্টম গিফট শপ</div>
+  <h1>যে উপহার দেখলে<br><span class="highlight">চোখে জল আসে</span> —<br>সেটাই দিন <span class="red">আপনার প্রিয়জনকে</span></h1>
+  <p class="hero-sub">নিজের ছবি, নাম বা বিশেষ মুহূর্ত দিয়ে তৈরি কাস্টম সাবলিমেশন মগ।<br>জন্মদিন, বিবাহবার্ষিকী, অফিস গিফট — সব উপলক্ষে পারফেক্ট।</p>
+  <div class="hero-cta-group">
+    <a href="https://wa.me/8801581657237" class="btn-primary">📲 এখনই অর্ডার করুন</a>
+    <a href="#products" class="btn-secondary">মগের ধরন দেখুন ↓</a>
+  </div>
+</section>
+
+<!-- IMAGE SLIDER -->
+<div class="slider-section">
+  <div class="slider-wrap" id="sliderWrap">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slide">
+        <img src="Black-Magic-Mug-Cover-Banner-.jpg">
+        <div class="slide-caption"><h3>🖤 ব্ল্যাক ম্যাজিক মগ</h3><p>গরম পানি দিলে ছবি ভেসে ওঠে — প্রতিবার অবাক করবে!</p><div class="price">৳৫০০ /একদাম</div></div>
+      </div>
+      <div class="slide">
+        <img src="Love-Rim-Mug-Cover-Banner-.jpg">
+        <div class="slide-caption"><h3>❤️ লাভ রিম মগ</h3><p>হার্ট শেপের হ্যান্ডেল — রোমান্টিক গিফটের জন্য পারফেক্ট</p><div class="price">৳৪৭০ /একদাম</div></div>
+      </div>
+      <div class="slide">
+        <img src="Rim-Mug-Cover-Banner-.jpg">
+        <div class="slide-caption"><h3>🎨 কালার রিম মগ</h3><p>রঙিন রিম ও হ্যান্ডেল — প্রাণবন্ত ও আধুনিক ডিজাইন</p><div class="price">৳৪২০ /একদাম</div></div>
+      </div>
+      <div class="slide">
+        <img src="White Mug Cover Banner .jpg">
+        <div class="slide-caption"><h3>☕ চাইনিজ সাদা মগ</h3><p>ক্লাসিক সাদা মগ — সবচেয়ে জনপ্রিয় ও সাশ্রয়ী বিকল্প</p><div class="price">৳৩২০ /একদাম</div></div>
+      </div>
+    </div>
+    <button class="slider-btn slider-prev" onclick="changeSlide(-1)">&#8249;</button>
+    <button class="slider-btn slider-next" onclick="changeSlide(1)">&#8250;</button>
+  </div>
+  <div class="slider-dots" id="sliderDots">
+    <div class="dot active" onclick="goToSlide(0)"></div>
+    <div class="dot" onclick="goToSlide(1)"></div>
+    <div class="dot" onclick="goToSlide(2)"></div>
+    <div class="dot" onclick="goToSlide(3)"></div>
+  </div>
+</div>
+
+<div class="trust-strip">
+  <div class="trust-item"><span class="icon">✅</span> ১০০% অ্যাডভান্স পেমেন্ট</div>
+  <div class="trust-item"><span class="icon">🚚</span> সারা বাংলাদেশে ডেলিভারি</div>
+  <div class="trust-item"><span class="icon">⏱️</span> ২৪-৪৮ ঘণ্টায় রেডি</div>
+  <div class="trust-item"><span class="icon">🎨</span> ১০০% কাস্টম ডিজাইন</div>
+  <div class="trust-item"><span class="icon">⭐</span> ৫★ রেটেড সার্ভিস</div>
+</div>
+
+<div class="partner-section">
+  <div class="partner-inner">
+    <span class="partner-badge">অফিসিয়াল পার্টনার</span>
+    <p class="partner-text">HM Gift House হলো <span>HM Computer & Printers</span>-এর একটি অনুমোদিত প্রতিষ্ঠান।<br>📍 উপজেলা রোড, চান্দিনা, কুমিল্লা — বিশ্বস্ততার সাথে সেবা দিয়ে আসছি।</p>
+  </div>
+</div>
+
+<section class="pain-section fade-up">
+  <div class="section-label">😔 একটু ভাবুন</div>
+  <h2 class="section-title" style="color:white;margin-bottom:12px">সাধারণ গিফট দিয়ে কী লাভ<br>যেটা ২ দিনেই ভুলে যায়?</h2>
+  <p class="section-sub centered" style="color:rgba(255,255,255,.7);margin-bottom:32px;">প্রতিবছর লক্ষ লক্ষ টাকার গিফট কেনা হয় — কিন্তু বেশিরভাগই আলমারিতে ধুলো জমায়।</p>
+  <div class="pain-grid">
+    <div class="pain-card"><span class="emoji">🎁</span><p>মার্কেট থেকে কেনা গিফট দেখতে সুন্দর, কিন্তু সবাই একই জিনিস দেয় — কোনো বিশেষত্ব নেই।</p></div>
+    <div class="pain-card"><span class="emoji">💸</span><p>দামী জিনিস কিনলেও অনেকসময় প্রিয়জন খুশি হয় না — কারণ এতে কোনো আবেগ নেই।</p></div>
+    <div class="pain-card"><span class="emoji">😕</span><p>কী গিফট দেব বুঝতে পারি না, শেষে যা পাই তাই নিয়ে যাই — মনটা ভালো লাগে না।</p></div>
+  </div>
+  <div class="pain-solution">✨ <strong>সমাধান:</strong> একটি কাস্টম সাবলিমেশন মগ — যেখানে আপনার প্রিয়জনের ছবি, নাম বা বিশেষ স্মৃতি থাকবে। প্রতিদিন সকালে চা বানাতে গিয়ে আপনার কথা মনে পড়বে।</div>
+</section>
+
+<section class="products-section fade-up" id="products">
+  <div class="section-label">🛍️ আমাদের মগ কালেকশন</div>
+  <h2 class="section-title centered">৪ ধরনের কাস্টম সাবলিমেশন মগ</h2>
+  <p class="section-sub centered">সবার বাজেট ও পছন্দ অনুযায়ী বেছে নিন আপনার পারফেক্ট মগটি</p>
+  <div class="products-grid">
+    <div class="product-card">
+      <img class="product-img" src="white_mug.jpg">
+      <div class="product-name">চাইনিজ সাদা মগ</div>
+      <div class="product-desc">ক্লাসিক সাদা সাবলিমেশন মগ — সহজ, সুন্দর ও সবচেয়ে জনপ্রিয়</div>
+      <div class="product-price">৳৩২০ <span>/একদাম</span></div>
+    </div>
+    <div class="product-card popular">
+      <div class="popular-badge">⭐ সবচেয়ে বেশি বিক্রি</div>
+      <img class="product-img" src="magic_mug.jpg">
+      <div class="product-name">ব্ল্যাক ম্যাজিক মগ</div>
+      <div class="product-desc">গরম পানি দিলে ছবি ভেসে ওঠে — অবাক করে দেবে প্রিয়জনকে!</div>
+      <div class="product-price">৳৫০০ <span>/একদাম</span></div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="love_mug.jpg">
+      <div class="product-name">লাভ রিম মগ</div>
+      <div class="product-desc">হার্ট শেপের হ্যান্ডেল — রোমান্টিক গিফটের জন্য পারফেক্ট</div>
+      <div class="product-price">৳৪৭০ <span>/একদাম</span></div>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="color_mug.jpg">
+      <div class="product-name">কালার রিম মগ</div>
+      <div class="product-desc">রঙিন রিম ও হ্যান্ডেল — প্রাণবন্ত ও আধুনিক ডিজাইন</div>
+      <div class="product-price">৳৪২০ <span>/একদাম</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="how-section fade-up">
+  <div class="section-label">📋 অর্ডার প্রক্রিয়া</div>
+  <h2 class="section-title centered">মাত্র ৪টি সহজ ধাপে পাচ্ছেন আপনার মগ</h2>
+  <div class="steps">
+    <div class="step"><div class="step-num">১</div><div class="step-title">WhatsApp করুন</div><div class="step-desc">আমাদের নম্বরে মেসেজ করুন — আপনার পছন্দের ছবি ও লেখা পাঠান</div><span class="step-tag">📲 01581-657237</span><span class="step-arrow">›</span></div>
+    <div class="step"><div class="step-num">২</div><div class="step-title">ডিজাইন কনফার্ম</div><div class="step-desc">আমরা ডিজাইন তৈরি করব — অ্যাপ্রুভ করলে পেমেন্ট লিংক পাঠাব</div><span class="step-tag">✅ bKash / Nagad</span><span class="step-arrow">›</span></div>
+    <div class="step"><div class="step-num">৩</div><div class="step-title">মগ প্রিন্ট হবে</div><div class="step-desc">পেমেন্টের পর ২৪-৪৮ ঘণ্টায় সাবলিমেশন প্রিন্ট সম্পন্ন হবে</div><span class="step-tag">🖨️ ২৪-৪৮ ঘণ্টা</span><span class="step-arrow">›</span></div>
+    <div class="step"><div class="step-num">৪</div><div class="step-title">বাড়িতে পাবেন</div><div class="step-desc">কুরিয়ারে পাঠানো হবে — ট্র্যাকিং নম্বর দেওয়া হবে</div><span class="step-tag">🚚 সারা বাংলাদেশ</span></div>
+  </div>
+</section>
+
+<section class="courier-section fade-up">
+  <div class="section-label" style="background:rgba(255,255,255,.1);color:var(--gold)">🚚 ডেলিভারি চার্জ</div>
+  <h2 class="section-title">যত বেশি অর্ডার — তত কম খরচ!</h2>
+  <p class="section-sub centered">সারা বাংলাদেশে দ্রুত ও নিরাপদ কুরিয়ার সার্ভিস</p>
+  <div class="courier-grid">
+    <div class="courier-card"><span class="courier-icon">📦</span><div class="courier-qty">১-২টি মগ</div><div class="courier-label">ছোট অর্ডার</div><div class="courier-price">৳৯০</div><div class="courier-price-sub">ডেলিভারি চার্জ</div></div>
+    <div class="courier-card"><span class="courier-icon">📦📦</span><div class="courier-qty">৩-৫টি মগ</div><div class="courier-label">মাঝারি অর্ডার</div><div class="courier-price">৳১৫০</div><div class="courier-price-sub">ডেলিভারি চার্জ</div></div>
+    <div class="courier-card"><span class="courier-icon">🎁📦</span><div class="courier-qty">৫-১০টি মগ</div><div class="courier-label">বড় অর্ডার</div><div class="courier-price">৳২০০</div><div class="courier-price-sub">ডেলিভারি চার্জ</div></div>
+    <div class="courier-card free-card"><span class="courier-icon">🎉</span><div class="courier-qty">১০+ মগ</div><div class="courier-label">বাল্ক / কর্পোরেট</div><div class="courier-price free">সম্পূর্ণ বিনামূল্যে!</div><div class="courier-price-sub" style="color:rgba(255,255,255,.7)">ফ্রি কুরিয়ার সার্ভিস</div></div>
+  </div>
+  <div class="courier-note">🏢 <strong>১০টির বেশি মগে ফ্রি ডেলিভারি!</strong> বাল্ক অর্ডারে বিশেষ ছাড়ের জন্য কল করুন: <strong>📞 01581-657237</strong></div>
+</section>
+
+<section class="why-section fade-up">
+  <div class="section-label" style="background:rgba(245,166,35,.2);color:var(--gold)">💪 কেন আমরা?</div>
+  <h2 class="section-title">HM Gift House কেন বেছে নেবেন?</h2>
+  <div class="why-grid">
+    <div class="why-card"><span class="why-icon">🎨</span><div class="why-title">প্রফেশনাল সাবলিমেশন প্রিন্ট</div><div class="why-desc">উচ্চমানের প্রযুক্তি — রঙ কখনো ফিকে হয় না</div></div>
+    <div class="why-card"><span class="why-icon">⚡</span><div class="why-title">দ্রুত ডেলিভারি</div><div class="why-desc">২৪-৪৮ ঘণ্টায় তৈরি, ৩-৫ দিনে বাড়িতে পৌঁছায়</div></div>
+    <div class="why-card"><span class="why-icon">🔒</span><div class="why-title">নিরাপদ প্যাকেজিং</div><div class="why-desc">মগ ভেঙে না যায় তাই বিশেষভাবে প্যাক করে পাঠানো হয়</div></div>
+    <div class="why-card"><span class="why-icon">📞</span><div class="why-title">সার্বক্ষণিক সাপোর্ট</div><div class="why-desc">অর্ডার থেকে ডেলিভারি পর্যন্ত সবসময় পাশে আছি</div></div>
+    <div class="why-card"><span class="why-icon">💰</span><div class="why-title">সাশ্রয়ী মূল্য</div><div class="why-desc">কম দামে সর্বোচ্চ মানের কাস্টম গিফট</div></div>
+    <div class="why-card"><span class="why-icon">🌟</span><div class="why-title">১০০% সন্তুষ্টি গ্যারান্টি</div><div class="why-desc">ডিজাইন দেখে অ্যাপ্রুভ করার পরেই তৈরি হবে</div></div>
+  </div>
+</section>
+
+<section class="urgency-section fade-up">
+  <h2>⏰ আজই অর্ডার দিন — স্টক সীমিত!</h2>
+  <p>প্রতিদিন নির্দিষ্ট সংখ্যক অর্ডার নেওয়া হয়।<br>দেরি করলে আপনার স্লট অন্যজন নিয়ে নেবেন!</p>
+  <a href="https://wa.me/8801581657237" class="btn-primary">📲 এখনই WhatsApp করুন</a>
+</section>
+
+<section class="order-section fade-up" id="order">
+  <div class="section-label">📦 অর্ডার করুন</div>
+  <h2 class="section-title centered">আপনার পছন্দের মাধ্যমে অর্ডার করুন</h2>
+  <p class="section-sub centered">মেসেজ করুন — ৩০ মিনিটের মধ্যে রিপ্লাই পাবেন</p>
+  <div class="order-box">
+    <div class="order-methods">
+      <a href="https://wa.me/8801581657237" class="order-method"><span class="method-icon">💬</span><div class="method-name">WhatsApp</div><div class="method-sub">সবচেয়ে দ্রুত</div></a>
+      <a href="tel:+8801581657237" class="order-method"><span class="method-icon">📞</span><div class="method-name">ফোন কল</div><div class="method-sub">সরাসরি কথা</div></a>
+    </div>
+    <div class="order-info">
+      ✅ <strong>পেমেন্ট:</strong> ডিজাইন অ্যাপ্রুভের পর লিংকে bKash / Nagad<br>
+      🚚 <strong>ডেলিভারি:</strong> ১-২টি ৳৯০ | ৩-৫টি ৳১৫০ | ৫-১০টি ৳২০০ | ১০+ ফ্রি<br>
+      ⏱️ <strong>সময়:</strong> ৩-৫ কার্যদিবস | 📍 <strong>সারা বাংলাদেশে</strong>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section fade-up">
+  <div class="section-label centered">❓ সাধারণ প্রশ্ন</div>
+  <h2 class="section-title centered">যা জানতে চান</h2>
+  <div class="faq-wrap">
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">কোন মানের ছবি দিতে হবে? <span class="arrow">+</span></button><div class="faq-a">যত বেশি HD ছবি দেবেন, সাবলিমেশন প্রিন্ট তত সুন্দর হবে। সাধারণ মোবাইলের ছবিও চলে। ছবি পাঠালে আমরা আগে কোয়ালিটি চেক করে জানাই।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">ডিজাইন আমি না দিলে আপনারা করে দেবেন? <span class="arrow">+</span></button><div class="faq-a">হ্যাঁ! শুধু ছবি ও পছন্দ জানান — ডিজাইনার বাকিটা সুন্দরভাবে সাজিয়ে দেবে। ডিজাইন দেখে অ্যাপ্রুভ করলে তারপরই তৈরি শুরু।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">পেমেন্ট কখন এবং কীভাবে করতে হবে? <span class="arrow">+</span></button><div class="faq-a">ডিজাইন কনফার্ম হওয়ার পর আমরা একটি পেমেন্ট লিংক পাঠাব। সেই লিংকে bKash বা Nagad দিয়ে সম্পূর্ণ টাকা পাঠাতে হবে। পেমেন্টের পরেই মগ প্রিন্ট শুরু হবে।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">সাবলিমেশন প্রিন্ট কি দীর্ঘস্থায়ী হয়? <span class="arrow">+</span></button><div class="faq-a">হ্যাঁ! সাবলিমেশন প্রিন্ট মগের সাথে স্থায়ীভাবে মিশে যায় — রঙ উঠে না, ফিকে হয় না। ডিশওয়াশারেও ধোয়া যায়।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">ঢাকার বাইরে কত দিনে পাব? <span class="arrow">+</span></button><div class="faq-a">সারা বাংলাদেশে সাধারণত ৩-৫ কার্যদিবস লাগে। কুরিয়ার ট্র্যাকিং নম্বর দেওয়া হয় — নিজেই ট্র্যাক করতে পারবেন।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">একসাথে অনেক মগ অর্ডার করলে ছাড় পাব? <span class="arrow">+</span></button><div class="faq-a">হ্যাঁ! ১০টির বেশি মগ অর্ডার করলে ডেলিভারি সম্পূর্ণ ফ্রি। বাল্ক অর্ডারে বিশেষ ছাড়ের জন্য সরাসরি কল করুন।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">মগ ভেঙে গেলে বা সমস্যা হলে? <span class="arrow">+</span></button><div class="faq-a">ডেলিভারিতে কোনো সমস্যা হলে আমরা দায়িত্ব নেব। ছবি পাঠালে সমাধান করে দেব। কাস্টমারের সন্তুষ্টিই আমাদের প্রধান লক্ষ্য।</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">ম্যাজিক মগে ঠিক কখন ছবি দেখা যায়? <span class="arrow">+</span></button><div class="faq-a">গরম চা বা কফি ঢাললে ৩০-৬০ সেকেন্ডের মধ্যে ছবি ও লেখা ভেসে ওঠে। ঠান্ডা হলে আবার কালো হয়ে যায়।</div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">HM <span>Gift House</span></div>
+  <div class="footer-tagline">বাংলাদেশের বিশ্বস্ত কাস্টম সাবলিমেশন গিফট পার্টনার 🇧🇩</div>
+  <div style="font-size:13px;color:rgba(255,255,255,.5);margin-bottom:18px;">একটি প্রতিষ্ঠান: <strong style="color:var(--gold)">HM Computer & Printers</strong> | 📍 উপজেলা রোড, চান্দিনা, কুমিল্লা</div>
+  <div class="footer-contact">
+    <a href="tel:+8801581657237">📞 01581-657237</a>
+    <a href="tel:+8801725466228">📞 01725-466228</a>
+    <a href="https://wa.me/8801581657237">💬 WhatsApp</a>
+    <a href="#">📘 Facebook</a>
+    <a href="#">📸 Instagram</a>
+  </div>
+  <div class="footer-bottom">© 2025 HM Gift House — সর্বস্বত্ব সংরক্ষিত</div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="https://wa.me/8801581657237" class="sticky-btn">💬 WhatsApp অর্ডার</a>
+</div>
+
+<script>
+let current=0,total=4,autoTimer;
+function updateSlider(){document.getElementById('sliderTrack').style.transform='translateX(-'+(current*100)+'%)';document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===current));}
+function changeSlide(d){current=(current+d+total)%total;updateSlider();resetAuto();}
+function goToSlide(i){current=i;updateSlider();resetAuto();}
+function resetAuto(){clearInterval(autoTimer);autoTimer=setInterval(()=>changeSlide(1),4500);}
+autoTimer=setInterval(()=>changeSlide(1),4500);
+let tx=0;
+const sw=document.getElementById('sliderWrap');
+sw.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+sw.addEventListener('touchend',e=>{const d=tx-e.changedTouches[0].clientX;if(Math.abs(d)>40)changeSlide(d>0?1:-1);},{passive:true});
+function toggleFaq(btn){const a=btn.nextElementSibling,o=a.classList.contains('open');document.querySelectorAll('.faq-a').forEach(x=>x.classList.remove('open'));document.querySelectorAll('.faq-q').forEach(x=>x.classList.remove('open'));if(!o){a.classList.add('open');btn.classList.add('open');}}
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
